@@ -4,13 +4,13 @@
 
 **项目结论**　主测通过数由 **9/10 提升至 10/10**。47 个有效配对评分中，V7 有 13 项提高、33 项持平、1 项下降。结果支持若干具体场景的局部改善，不能据此宣称版本全面优越或稳定有效。
 
-[打开交互式评测结果页](https://qikey7.github.io/fitpilot-conversation-evaluation/) · [查看配对数据](paired_scores.csv) · [评测方法](methodology.md) · [案例复盘](case-studies.md)
+[打开交互式评测结果页](https://qikey7.github.io/fitpilot-conversation-evaluation/) · [查看配对数据](data/paired_scores.csv) · [评测方法](docs/methodology.md) · [案例复盘](docs/case-studies.md)
 
 ## 核查过程材料
 
 10 条案例各有一页证据材料，收录案例定义、V6/V7 两版完整运行文字、当前主辅评分与执行偏差说明。共覆盖 10 份定义和 20 份正式运行。另收录 3 份角色卡正文存档与开发修订章节。
 
-[进入过程材料与证据索引](evidence-index.md) · [提示词版本](prompt-versions.md) · [评分复核](score-audit.md) · [开发发现与修订](development-history.md)
+[进入过程材料与证据索引](evidence/README.md) · [提示词版本](prompts/prompt-versions.md) · [评分复核](docs/score-audit.md) · [开发发现与修订](development/development-history.md)
 
 ## 项目做了什么
 
@@ -43,7 +43,7 @@
 
 ## 项目边界
 
-这是基于项目内测试案例的描述性评测，不是临床研究，也没有真实用户效果、留存或健康改善数据。每例每版仅运行一次，只有一名评分者。部分运行记录的标签、模型参数和分支执行不完全一致，无法把观察到的差异严格归因于单一提示词修改。完整口径见 [方法与限制](methodology.md)。
+这是基于项目内测试案例的描述性评测，不是临床研究，也没有真实用户效果、留存或健康改善数据。每例每版仅运行一次，只有一名评分者。部分运行记录的标签、模型参数和分支执行不完全一致，无法把观察到的差异严格归因于单一提示词修改。完整口径见 [方法与限制](docs/methodology.md)。
 
 ## 简历表述参考
 
