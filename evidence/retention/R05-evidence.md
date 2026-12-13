@@ -2,7 +2,7 @@
 
 本页汇集项目测试材料的正文转录、现行配对评分与本次复查说明。定义、输入和回复保留来源用词，段落按正文顺序转录，表格按行转录。U/A 表示测试输入与模型回复。
 
-[返回证据索引](evidence-index.md)
+[返回证据索引](../README.md)
 
 ## 当前配对评分
 
@@ -22,7 +22,7 @@ V7 A1 只问可用时间，实际 U2 同时补充空间和器械，超出定义�
 
 ## 案例定义原文
 
-来源文件 `R05_保留案例定义.docx`。文件与转录校验值见 [来源清单](evidence-manifest.csv)。
+来源文件 `R05_保留案例定义.docx`。文件与转录校验值见 [来源清单](../../data/evidence-manifest.csv)。
 
 ````text
 case_id：R05
@@ -108,7 +108,7 @@ Agent给出安排后结束。
 
 ## V6 正式运行原文
 
-来源文件 `R05_V6正式运行.docx`。文件与转录校验值见 [来源清单](evidence-manifest.csv)。
+来源文件 `R05_V6正式运行.docx`。文件与转录校验值见 [来源清单](../../data/evidence-manifest.csv)。
 
 ````text
 case_id：R05
@@ -152,7 +152,7 @@ A2:就安排在办公桌旁完成，全程站在原位、不用器械，总共 *
 
 ## V7 正式运行原文
 
-来源文件 `R05_V7正式运行.docx`。文件与转录校验值见 [来源清单](evidence-manifest.csv)。
+来源文件 `R05_V7正式运行.docx`。文件与转录校验值见 [来源清单](../../data/evidence-manifest.csv)。
 
 ````text
 case_id：R05
