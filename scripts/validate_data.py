@@ -4,8 +4,8 @@ import csv
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "paired_scores.csv"
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data" / "paired_scores.csv"
 
 with DATA.open(encoding="utf-8-sig", newline="") as file:
     rows = list(csv.DictReader(file))
