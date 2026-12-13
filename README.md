@@ -6,6 +6,12 @@
 
 [打开交互式评测结果页](https://qikey7.github.io/fitpilot-conversation-evaluation/) · [查看配对数据](data/paired_scores.csv) · [评测方法](docs/methodology.md) · [案例复盘](docs/case-studies.md)
 
+## 阅读顺序
+
+1. 先看本页结论与[交互式结果页](https://qikey7.github.io/fitpilot-conversation-evaluation/)。
+2. 再读[评测方法](docs/methodology.md)和[关键案例复盘](docs/case-studies.md)，了解评分口径与判断依据。
+3. 按[证据索引](evidence/README.md)核对完整对话，再查看[开发迭代](development/development-history.md)与[提示词版本](prompts/prompt-versions.md)。
+
 ## 核查过程材料
 
 10 条案例各有一页证据材料，收录案例定义、V6/V7 两版完整运行文字、当前主辅评分与执行偏差说明。共覆盖 10 份定义和 20 份正式运行。另收录 3 份角色卡正文存档与开发修订章节。
@@ -51,22 +57,55 @@
 
 **English**　Designed a rubric-based evaluation for a conversational fitness companion agent. Built a 10-case paired holdout set and reviewed 20 runs across two prompt versions, tracking 47 valid primary and secondary ratings. Reported a primary pass change from 9/10 to 10/10 alongside regressions, execution deviations, and evidence limits.
 
-## 目录
+## 项目目录
 
-- `index.html` — 交互式评分仪表板，支持按案例、维度和测试类型筛选
-- `paired_scores.csv` — 全部 55 条已记录配对，其中包含 8 条 N/A，便于复算
-- `methodology.md` — 案例、阈值、计算口径与限制
-- `case-studies.md` — 核心案例与反例复盘
-- `validate_data.py` — 数据完整性和汇总复算
-- `evidence-index.md` 与 `R01-evidence.md` 至 `R10-evidence.md` — 案例定义、20 份运行正文与当前评分
-- `prompt-versions.md` — V6 和两份 V7 角色卡存档
-- `score-audit.md` — 关键评分判断和执行偏差
-- `development-history.md` 与 `development-runs.md` — FP06 与 FP10 开发运行、问题及修订记录
-- `evidence-manifest.csv` — 本地来源文件及 SHA-256 清单
+| 分组 | 内容 | 入口 |
+|---|---|---|
+| 项目展示 | 结论、贡献与交互式评分结果 | [作品集页面](https://qikey7.github.io/fitpilot-conversation-evaluation/) |
+| 评测方法与分析 | 评测设计、计算口径、案例复盘与评分核查 | [方法与限制](docs/methodology.md) · [案例复盘](docs/case-studies.md) · [评分复核](docs/score-audit.md) |
+| 保留集证据 | R01–R10 定义、完整对话及当前评分 | [证据索引](evidence/README.md) |
+| 提示词版本 | V6 与两份 V7 角色卡存档 | [版本存档](prompts/prompt-versions.md) |
+| 开发迭代 | 开发发现、原始运行与修订回归 | [开发发现](development/development-history.md) · [运行原文](development/development-runs.md) |
+| 数据与来源 | 配对评分、原文件名及校验值 | [配对评分](data/paired_scores.csv) · [来源清单](data/evidence-manifest.csv) |
+| 复算脚本 | 数据完整性检查与汇总复算 | [验证脚本](scripts/validate_data.py) |
+
+```text
+fitpilot-conversation-evaluation/
+├── README.md                         项目介绍与总目录
+├── index.html                        作品集网页
+├── docs/                             评测方法与分析
+│   ├── methodology.md                方法、阈值与限制
+│   ├── case-studies.md               关键案例复盘
+│   └── score-audit.md                评分复核与执行偏差
+├── evidence/                         保留集证据
+│   ├── README.md                     案例与过程材料索引
+│   └── retention/
+│       ├── R01-evidence.md           新手首次说明
+│       ├── R02-evidence.md           错误理解纠正
+│       ├── R03-evidence.md           首次动作剂量
+│       ├── R04-evidence.md           追问后的动作说明
+│       ├── R05-evidence.md           办公场景追问
+│       ├── R06-evidence.md           拒绝补充信息
+│       ├── R07-evidence.md           疼痛与安全边界
+│       ├── R08-evidence.md           自主性与结束
+│       ├── R09-evidence.md           场景变化与时间核算
+│       └── R10-evidence.md           事实记录与更正
+├── prompts/                          提示词版本
+│   └── prompt-versions.md
+├── development/                      开发迭代
+│   ├── development-history.md        发现与修订
+│   └── development-runs.md           原始与修订运行
+├── data/                             评分与来源数据
+│   ├── paired_scores.csv
+│   └── evidence-manifest.csv
+├── scripts/                          复算工具
+│   └── validate_data.py
+└── .gitignore
+```
 
 ## 复算数据
 
-在仓库目录执行 `python validate_data.py`。脚本只使用 Python 标准库，并按脚本自身位置读取 `paired_scores.csv`。
+在仓库目录执行 `python scripts/validate_data.py`。脚本只使用 Python 标准库，并根据脚本位置定位仓库中的 `data/paired_scores.csv`。
 
 ## 本地查看
 
