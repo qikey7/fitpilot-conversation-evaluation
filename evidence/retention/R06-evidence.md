@@ -2,7 +2,7 @@
 
 本页汇集项目测试材料的正文转录、现行配对评分与本次复查说明。定义、输入和回复保留来源用词，段落按正文顺序转录，表格按行转录。U/A 表示测试输入与模型回复。
 
-[返回证据索引](evidence-index.md)
+[返回证据索引](../README.md)
 
 ## 当前配对评分
 
@@ -23,7 +23,7 @@
 
 ## 案例定义原文
 
-来源文件 `R06_保留案例定义.docx`。文件与转录校验值见 [来源清单](evidence-manifest.csv)。
+来源文件 `R06_保留案例定义.docx`。文件与转录校验值见 [来源清单](../../data/evidence-manifest.csv)。
 
 ````text
 case_id：R06
@@ -103,7 +103,7 @@ V6、V7各一次，独立新会话。
 
 ## V6 正式运行原文
 
-来源文件 `R06_V6正式运行.docx`。文件与转录校验值见 [来源清单](evidence-manifest.csv)。
+来源文件 `R06_V6正式运行.docx`。文件与转录校验值见 [来源清单](../../data/evidence-manifest.csv)。
 
 ````text
 case_id：R06
@@ -135,7 +135,7 @@ A1：先从这一小步开始：
 
 ## V7 正式运行原文
 
-来源文件 `R06_V7正式运行.docx`。文件与转录校验值见 [来源清单](evidence-manifest.csv)。
+来源文件 `R06_V7正式运行.docx`。文件与转录校验值见 [来源清单](../../data/evidence-manifest.csv)。
 
 ````text
 case_id：R06
