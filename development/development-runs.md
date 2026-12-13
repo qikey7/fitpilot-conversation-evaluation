@@ -4,7 +4,7 @@
 
 部分开发原始记录重复使用相同 run_id。此处按来源文件名与正文中的 case_id 对照，运行编号记录的歧义继续保留。FP10 修订版结束于 A3，后续疼痛处理尚未观察。
 
-[开发发现与修订章节](development-history.md) · [提示词版本](prompt-versions.md) · [证据索引](evidence-index.md)
+[开发发现与修订章节](development-history.md) · [提示词版本](../prompts/prompt-versions.md) · [证据索引](../evidence/README.md)
 
 ## FP06_V7开发回归
 
