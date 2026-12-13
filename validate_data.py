@@ -4,7 +4,7 @@ import csv
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "paired_scores.csv"
 
 with DATA.open(encoding="utf-8-sig", newline="") as file:
@@ -22,6 +22,15 @@ def passed(row: dict[str, str], score_key: str) -> bool:
 def changes(group: list[dict[str, str]]) -> Counter[str]:
     return Counter("提高" if int(r["v7_score"]) > int(r["v6_score"]) else "下降" if int(r["v7_score"]) < int(r["v6_score"]) else "持平" for r in group)
 
+assert len({(row["case_id"], row["dimension"]) for row in rows}) == len(rows)
+assert {row["case_id"] for row in main} == {f"R{index:02d}" for index in range(1, 11)}
+assert len(main) == 10 and len(aux) == 37
+for row in valid:
+    assert 1 <= int(row["v6_score"]) <= 5
+    assert 1 <= int(row["v7_score"]) <= 5
+    assert int(row["delta"]) == int(row["v7_score"]) - int(row["v6_score"])
+    expected_status = "双通过" if passed(row, "v6_score") else "未通过→通过"
+    assert passed(row, "v7_score") and row["status"] == expected_status
 assert len(rows) == 55, f"Expected 55 recorded rows, found {len(rows)}"
 assert len(valid) == 47 and len(na) == 8
 assert (sum(passed(r, "v6_score") for r in main), sum(passed(r, "v7_score") for r in main)) == (9, 10)

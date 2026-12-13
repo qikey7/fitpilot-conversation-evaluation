@@ -4,7 +4,13 @@
 
 **项目结论**　主测通过数由 **9/10 提升至 10/10**。47 个有效配对评分中，V7 有 13 项提高、33 项持平、1 项下降。结果支持若干具体场景的局部改善，不能据此宣称版本全面优越或稳定有效。
 
-[打开交互式评测结果页](index.html) · [查看配对数据](paired_scores.csv) · [评测方法](methodology.md) · [案例复盘](case-studies.md)
+[打开交互式评测结果页](https://qikey7.github.io/fitpilot-conversation-evaluation/) · [查看配对数据](paired_scores.csv) · [评测方法](methodology.md) · [案例复盘](case-studies.md)
+
+## 核查过程材料
+
+10 条案例各有一页证据材料，收录案例定义、V6/V7 两版完整运行文字、当前主辅评分与执行偏差说明。共覆盖 10 份定义和 20 份正式运行。另收录 3 份角色卡正文存档与开发修订章节。
+
+[进入过程材料与证据索引](evidence-index.md) · [提示词版本](prompt-versions.md) · [评分复核](score-audit.md) · [开发发现与修订](development-history.md)
 
 ## 项目做了什么
 
@@ -52,6 +58,15 @@
 - `methodology.md` — 案例、阈值、计算口径与限制
 - `case-studies.md` — 核心案例与反例复盘
 - `validate_data.py` — 数据完整性和汇总复算
+- `evidence-index.md` 与 `R01-evidence.md` 至 `R10-evidence.md` — 案例定义、20 份运行正文与当前评分
+- `prompt-versions.md` — V6 和两份 V7 角色卡存档
+- `score-audit.md` — 关键评分判断和执行偏差
+- `development-history.md` 与 `development-runs.md` — FP06 与 FP10 开发运行、问题及修订记录
+- `evidence-manifest.csv` — 本地来源文件及 SHA-256 清单
+
+## 复算数据
+
+在仓库目录执行 `python validate_data.py`。脚本只使用 Python 标准库，并按脚本自身位置读取 `paired_scores.csv`。
 
 ## 本地查看
 
