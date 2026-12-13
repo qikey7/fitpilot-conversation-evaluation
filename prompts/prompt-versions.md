@@ -6,7 +6,7 @@
 
 V7 候选版在 V6 基础上加入新手表达、首次动作起始姿势与移动和剂量说明、只解释所问动作的规则。V7 候选副本进一步加入拒绝对象区分段落，涉及“不补旧训练”与“今天是否活动”的边界。两份 V7 均已有每轮至多一个关键问题的要求。开发阶段 FP10 的改善不能归因为新增一条 FP10 专用规则。
 
-[开发发现与修订](development-history.md) · [完整证据索引](evidence-index.md)
+[开发发现与修订](../development/development-history.md) · [完整证据索引](../evidence/README.md)
 
 ## V6 本地角色卡
 
