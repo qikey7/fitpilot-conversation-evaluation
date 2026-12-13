@@ -1,5 +1,7 @@
 # 过程材料与证据索引
 
+[返回项目首页](../README.md) · [评测方法](../docs/methodology.md)
+
 从结论进入配对评分，再核对定义、实际输入、完整输出和执行偏差。每个 R 案例文件包含案例定义与 V6/V7 两份运行的正文，覆盖 10 份定义和 20 份正式运行。所有病例或身体感受表述均位于项目测试案例语境。
 
 ## 保留集案例
@@ -17,14 +19,20 @@
 | R09 | 场景变化与时间核算 | [定义与两版完整对话](retention/R09-evidence.md) |
 | R10 | 事实记录与更正 | [定义与两版完整对话](retention/R10-evidence.md) |
 
-## 版本与评分依据
+## 提示词与版本
 
-- [提示词版本存档](../prompts/prompt-versions.md) 收录 V6、V7 候选版和 V7 候选副本的正文，并说明版本与运行关联的记录缺口。
-- [评分复核与执行偏差](../docs/score-audit.md) 记录 R01、R03、R04、R08 等关键判断与本次复查发现。
-- [开发运行原文](../development/development-runs.md) 收录 FP06 与 FP10 的原始和修订运行，保留低分、波动与相应评分说明。
-- [开发发现与修订](../development/development-history.md) 保留 FP06、FP10 原始问题、波动与有限回归的章节存档。
+- [提示词版本存档](../prompts/prompt-versions.md) 收录 V6、V7 候选版和候选副本的正文，并说明版本与运行关联的记录缺口。
+
+## 开发迭代
+
+- [开发发现与修订](../development/development-history.md) 记录问题、修订思路与回归结果。
+- [开发运行原文](../development/development-runs.md) 收录 FP06、FP10 原始与修订运行。
+
+## 评分复核与数据来源
+
+- [评分复核与执行偏差](../docs/score-audit.md) 记录关键判断和执行差异。
 - [完整配对评分](../data/paired_scores.csv) 包含 55 条记录、47 条数值配对与 8 条 N/A。
-- [来源文件清单](../data/evidence-manifest.csv) 记录原始文件名、文件 SHA-256、转录正文 SHA-256 和发布去向。
+- [来源文件清单](../data/evidence-manifest.csv) 记录原文件名、文件与正文校验值、整理后的发布路径。
 
 ## 转录口径
 
