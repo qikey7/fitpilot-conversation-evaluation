@@ -2,7 +2,7 @@
 
 本页转录已有开发章节，呈现 FP06 与 FP10 的问题、回归分数和归因边界。开发案例与 R01–R10 保留集分开统计。原始运行及修订记录见 [开发运行原文](development-runs.md)。
 
-[角色卡版本](prompt-versions.md) · [证据索引](evidence-index.md)
+[角色卡版本](../prompts/prompt-versions.md) · [证据索引](../evidence/README.md)
 
 来源 `FitPilot_最终报告第3章_开发发现与修订.docx`。
 
