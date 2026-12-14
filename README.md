@@ -1,4 +1,4 @@
-# FitPilot 对话式运动陪伴 Agent 评测
+# FitPilot 大模型对话评测作品集
 
 > 一项围绕对话质量、指令遵循与安全边界的实践项目。通过冻结案例、配对运行、Rubric 评分和错误复盘，比较 FitPilot V6 与 V7 候选修订版在保留集上的表现。
 
@@ -6,9 +6,21 @@
 
 [打开交互式评测结果页](https://qikey7.github.io/fitpilot-conversation-evaluation/) · [查看配对数据](data/paired_scores.csv) · [评测方法](docs/methodology.md) · [案例复盘](docs/case-studies.md)
 
+## 三个项目的分工与联系
+
+围绕同一 FitPilot Agent，项目依次推进需求与原型、开发评测、保留集版本比较。作品集按大模型评测实习的展示需要，采用以下比重。
+
+| 项目 | 展示比重 | 主要材料 |
+|---|---|---|
+| 项目一 需求探索与 Agent 原型 | 15% | [Dify 状态更新、验收标准和早期修订](projects/01-prototype/README.md) |
+| 项目二 开发评测与规则迭代 | 30% | [FP 案例、V5 V6 对比、开发验证及岑舟场景](projects/02-development-evaluation/README.md) |
+| 项目三 保留集配对评测与审计 | 55% | [V6 V7 方法与结果](docs/methodology.md) · [评分复核](docs/score-audit.md) |
+
+[三阶段关系与材料总览](projects/README.md) 说明需求如何形成验收标准、开发问题如何进入修订，以及当前配对评测如何核查版本表现。项目使用 AI 工具辅助分析、整理和脚本生成。早期分数按阶段口径保留，并附来源冲突说明。
+
 ## 阅读顺序
 
-1. 先看本页结论与[交互式结果页](https://qikey7.github.io/fitpilot-conversation-evaluation/)。
+1. 先看[三个项目的关系](projects/README.md)、本页结论与[交互式结果页](https://qikey7.github.io/fitpilot-conversation-evaluation/)。
 2. 再读[评测方法](docs/methodology.md)和[关键案例复盘](docs/case-studies.md)，了解评分口径与判断依据。
 3. 按[证据索引](evidence/README.md)核对完整对话，再查看[开发迭代](development/development-history.md)与[提示词版本](prompts/prompt-versions.md)。
 
@@ -55,6 +67,7 @@
 
 | 分组 | 内容 | 入口 |
 |---|---|---|
+| 前期项目 | 原型、早期迭代、开发评测和跨场景案例 | [三阶段总览](projects/README.md) |
 | 项目展示 | 结论、贡献与交互式评分结果 | [作品集页面](https://qikey7.github.io/fitpilot-conversation-evaluation/) |
 | 评测方法与分析 | 评测设计、计算口径、案例复盘与评分核查 | [方法与限制](docs/methodology.md) · [案例复盘](docs/case-studies.md) · [评分复核](docs/score-audit.md) |
 | 保留集证据 | R01–R10 定义、完整对话及当前评分 | [证据索引](evidence/README.md) |
@@ -67,6 +80,11 @@
 fitpilot-conversation-evaluation/
 ├── README.md                         项目介绍与总目录
 ├── index.html                        作品集网页
+├── projects/                         前期项目与三阶段关系
+│   ├── README.md                     三阶段总览
+│   ├── 01-prototype/                 需求 原型 状态运行 早期修订
+│   ├── 02-development-evaluation/    开发案例 对比验证 配置与审计
+│   └── source-manifest.csv           早期材料来源校验值
 ├── docs/                             评测方法与分析
 │   ├── methodology.md                方法、阈值与限制
 │   ├── case-studies.md               关键案例复盘
@@ -104,3 +122,4 @@ fitpilot-conversation-evaluation/
 ## 本地查看
 
 直接在浏览器打开 `index.html`。若浏览器限制本地 CSV 读取，可在仓库目录运行 `python -m http.server 8000`，然后访问 `http://localhost:8000`。
+
