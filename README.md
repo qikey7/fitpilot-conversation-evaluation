@@ -51,12 +51,6 @@
 
 这是基于项目内测试案例的描述性评测，不是临床研究，也没有真实用户效果、留存或健康改善数据。每例每版仅运行一次，只有一名评分者。部分运行记录的标签、模型参数和分支执行不完全一致，无法把观察到的差异严格归因于单一提示词修改。完整口径见 [方法与限制](docs/methodology.md)。
 
-## 简历表述参考
-
-**中文**　设计并执行运动陪伴 Agent 对话质量评测，建立 9 维评分口径与 10 条冻结配对案例；复核 V6/V7 共 20 次运行、47 项有效主辅评分，识别主测通过数由 9/10 到 10/10 的变化，同时保留反例、执行偏差与结论边界。
-
-**English**　Designed a rubric-based evaluation for a conversational fitness companion agent. Built a 10-case paired holdout set and reviewed 20 runs across two prompt versions, tracking 47 valid primary and secondary ratings. Reported a primary pass change from 9/10 to 10/10 alongside regressions, execution deviations, and evidence limits.
-
 ## 项目目录
 
 | 分组 | 内容 | 入口 |
